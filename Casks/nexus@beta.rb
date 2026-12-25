@@ -1,6 +1,6 @@
 cask "nexus@beta" do
-  version "1.3.1-beta.56"
-  sha256 "e332ab69d9fa2a34467ae8622bb2c2f948712c62b19fa0d4d683b900174b61a1"
+  version "1.3.1-beta.58"
+  sha256 "10d79c0d84381235482608a45f656e26cf94705bad082520d27d4bcba890f0db"
 
   url "https://github.com/Lightblues/nexus/releases/download/nexus-beta/Nexus-#{version}.dmg"
   name "Nexus (beta)"
