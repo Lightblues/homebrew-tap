@@ -1,6 +1,6 @@
 cask "nexus" do
-  version "1.3.1"
-  sha256 "7787bce4cbea10bd6c628e7e17520ccaee0c167f4db910173d0d2a30c82b5dfc"
+  version "1.4.0"
+  sha256 "e5c7e488b2c7eee27627e5afbb95d54a3f565ba434fb72054d13fbad9771072a"
 
   # Universal binary (arm64 + x86_64). Single DMG covers both architectures.
   url "https://github.com/Lightblues/nexus/releases/download/nexus-v#{version}/Nexus-#{version}.dmg"
